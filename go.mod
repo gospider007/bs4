@@ -7,7 +7,7 @@ require (
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328
 	github.com/gospider007/tools v0.0.0-20261027055816-c82755b053db
-	golang.org/x/net v0.61.0
+	golang.org/x/net v0.62.0
 )
 
 require (
