@@ -6,7 +6,7 @@ require (
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac
 	github.com/gospider007/re v0.0.0-20260824054539-32823144d328
-	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
+	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66
 	golang.org/x/net v0.65.0
 )
 
